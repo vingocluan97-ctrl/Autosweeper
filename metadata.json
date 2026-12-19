@@ -1,0 +1,6 @@
+{
+  "name": "WalletRescue — Secure EVM Asset Recovery",
+  "description": "Generate a sponsor wallet, prepare EVM asset recovery operations, and withdraw remaining gas from one streamlined dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

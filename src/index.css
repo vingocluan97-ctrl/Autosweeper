@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  --color-periwinkle: #dfe3f5;
+  --color-ink: #1d1d1d;
+  --color-pastel-blue: #c5cef5;
+  --color-pastel-peach: #f5d5c0;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #dfe3f5;
+    color: #1d1d1d;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+}
